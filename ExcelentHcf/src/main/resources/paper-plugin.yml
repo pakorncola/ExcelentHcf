@@ -1,0 +1,46 @@
+
+#loader: pk.cola.excelentHcf.ExcelentHcfLoader
+api-version: '1.21.11'
+name: ExcelentHcf
+main: pk.cola.excelentHcf.ExcelentHcf
+bootstrapper: pk.cola.excelentHcf.ExcelentHcfBootstrap
+version: '${version}'
+load: POSTWORLD
+dependencies:
+  server:
+    Vault:
+      load: BEFORE
+      required: true
+      join-classpath: true
+    DiscordSRV:
+      load: BEFORE
+      required: true
+      join-classpath: true
+    UltimateLogger:
+      load: BEFORE
+      required: true
+      join-classpath: true
+    InteractiveChat:
+      load: BEFORE
+      required: true
+      join-classpath: true
+    InteractiveChatDiscordSrvAddon:
+      load: BEFORE
+      required: true
+      join-classpath: true
+    CommandAPI:
+      load: BEFORE
+      required: true
+      join-classpath: true
+    PlaceholderAPI:
+      load: BEFORE
+      required: true
+      join-classpath: true
+    WorldGuard:
+      load: BEFORE
+      required: true
+      join-classpath: true
+    AuraSkills:
+      load: BEFORE
+      required: true
+      join-classpath: true
